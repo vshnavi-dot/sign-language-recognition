@@ -1,8 +1,27 @@
-# Sign Language / Gesture Recognition (Pretrained — No Training Needed)
+# Sign Language  Recognition 
+
+**Intern ID:** CITS8349 
+**NAME:** VAISHNAVI
+**Number of Weeks:**4 
+**Project Name:**Sign language recognition
 
 A real-time hand gesture recognition web app using **Google's pretrained MediaPipe
 Gesture Recognizer** model. No data collection, no training — it works the moment
 you download the model file.
+
+## Project Scope
+
+The **Sign Language Recognition System** is an AI-based project that uses **computer vision and machine learning** to recognize hand gestures through a camera and convert them into text.
+
+### Scope:
+
+* Detect hand gestures using a webcam.
+* Preprocess and analyze gesture images.
+* Recognize predefined sign language gestures.
+* Display the recognized sign as text in real time.
+* Use Python, OpenCV, MediaPipe, and TensorFlow/Keras.
+* Future scope includes sentence formation and text-to-speech conversion.
+
 
 ## What it recognizes
 
@@ -102,3 +121,6 @@ GIF to the README so recruiters can see it working without running it themselves
   and fall back to the pretrained model for the built-in gestures.
 - Map recognized gestures to actions (e.g., trigger a sound, control a slideshow,
   send a message) to turn this into a more interactive demo.
+
+## Author
+Vaishnavi — [GitHub](https://github.com/vshnavi-dot) | [LinkedIn](https://www.linkedin.com/in/vaishnavi-acharya-1955a933b?utm_source=share_via&utm_content=profile&utm_medium=member_android)
